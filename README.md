@@ -50,18 +50,6 @@ so that readers can understand the intent of the graphic even if they cannot see
 See the [PreTeXt support forum](https://groups.google.com/g/pretext-support/c/85ppIiY0VG8) for more
 information and the Zoom link.
 
-## Raised Math Members
-
-* put
-
-* here
-
-* the participants
-
-* and their
-
-* affiliations
-
 ## Dissemination
 
 Materials from the Raised Mathematics Project
