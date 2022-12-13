@@ -33,32 +33,22 @@ semantic version of the expression, including a spoken description.
 A method for navigating complicated structures, including chemical
 formulas and mathematical equations.
 
-* Evert Rasing's sonification tool (what is the name and link?)
+* [SenseMath](https://www.visio.org/en-gb/professional/expertise/onderzoeken/digitale-ontwikkelingen-innovaties/sensemath)
+An app which provides audible versions of graphs and formulas.
 
 * New tools under preliminary development, including an easier way to author
 accessible graphs and diagrams, and an easier way to write mathematics.
 
 ## Upcoming activities
 
-On December 21, Michael Cantino will lead an online seminar:
+On December 21, at 9:30am Pacific/12:30pm Eastern, Michael Cantino will lead an online seminar:
 
 > Alt text and long descriptions for scholarly materials
 
 Participants will learn the basics of describing figures, diagrams, and images,
 so that readers can understand the intent of the graphic even if they cannot see it.
-Details available soon.
-
-## Raised Math Members
-
-* put
-
-* here
-
-* the participants
-
-* and their
-
-* affiliations
+See the [PreTeXt support forum](https://groups.google.com/g/pretext-support/c/85ppIiY0VG8) for more
+information and the Zoom link.
 
 ## Dissemination
 
