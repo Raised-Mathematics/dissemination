@@ -1,8 +1,3 @@
-
-# Raised Mathematics
-
-> ### *Research and dissemination for accessible STEM materials*
-
 The Raised Mathematics project is working to improve the accessibility of
 educational, technical, and research materials for people with limited vision.
 Specific targets include tactile and audible graphics; mathematics in
@@ -18,7 +13,8 @@ software tools:
 * [PreTeXt](https://pretextbook.org).
 An authoring platform for technical documents which converts to braille,
 to accessible HTML, and to essentially any other output format.  PreTeXt
-incorporates all the other components of Raised Mathematics.
+incorporates all the other components of Raised Mathematics. Visit [PreTeXt support forum](https://groups.google.com/g/pretext-support/) 
+to connect with people working on the project.
 
 * [MathJax](https://mathjax.org)
 A JavaScript library which renders math formulas in web pages, converts
@@ -39,16 +35,15 @@ An app which provides audible versions of graphs and formulas.
 * New tools under preliminary development, including an easier way to author
 accessible graphs and diagrams, and an easier way to write mathematics.
 
-## Upcoming activities
+## Recent activities
 
-On December 21, at 9:30am Pacific/12:30pm Eastern, Michael Cantino will lead an online seminar:
+On December 21, at 9:30am Pacific/12:30pm Eastern, Michael Cantino led an online seminar:
 
 > Alt text and long descriptions for scholarly materials
 
-Participants will learn the basics of describing figures, diagrams, and images,
+Participants learned the basics of describing figures, diagrams, and images,
 so that readers can understand the intent of the graphic even if they cannot see it.
-See the [PreTeXt support forum](https://groups.google.com/g/pretext-support/c/85ppIiY0VG8) for more
-information and the Zoom link.
+
 
 ## Dissemination
 
