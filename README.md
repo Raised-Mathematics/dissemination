@@ -49,7 +49,7 @@ so that readers can understand the intent of the graphic even if they cannot see
 
 Materials from the Raised Mathematics Project
 
-* [Press Release](https://aimath.org/aimnews/braille/)
+* [Press Release](https://phys.org/news/2020-01-math-good-resources-students.html)
 * [Presentations, Talks and Lectures](presentations/)
 * [Videos from the TeX Symposium 2021](texsymp/)
 * [Braille files for Abstract Algebra: Theory and Applications](aata/)
